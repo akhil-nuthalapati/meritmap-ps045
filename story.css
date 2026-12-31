@@ -56,3 +56,4 @@ h1 em{font:550 1em/1.04 Fraunces,Georgia,serif;letter-spacing:-.06em;background:
 
 
 
+@media(min-height:651px) and (prefers-reduced-motion:no-preference){.story:not([data-chapter="3"]){touch-action:pan-x pinch-zoom}}
