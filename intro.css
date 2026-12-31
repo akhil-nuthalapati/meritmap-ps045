@@ -48,3 +48,32 @@ body{background:#ede5d9;color:#30132e}
 @media(max-width:600px){.quote{bottom:calc(50% + 113px)}}
 @media(max-height:590px){.settled .frame{width:790px}.settled .quote{font-size:22px;bottom:calc(50% + 86px)}.welcome-header .bar{height:48px}}
 @media(max-height:370px){.settled .quote{font-size:17px}.steps{bottom:-5px}}
+
+/* Signed-in account */
+.account-section:has(#member:not([hidden])){
+ display:grid;place-items:center;padding:96px 16px 54px;min-height:100svh
+}
+.account-card:has(#member:not([hidden])){
+ width:min(100%,472px);padding:clamp(22px,5vw,40px) clamp(20px,5vw,40px) 18px;
+ text-align:center;border-radius:26px
+}
+.account-card:has(#member:not([hidden]))>h2{font-size:clamp(30px,5vw,39px)}
+.account-card:has(#member:not([hidden]))>h2::before{
+ content:'✓';display:grid;place-items:center;margin:0 auto 20px;background:#ffce26;
+ color:#29102a;border-radius:50%;width:52px;height:52px;font:800 26px DM
+}
+.account-card:has(#member:not([hidden]))>p:first-of-type,
+.account-card:has(#member:not([hidden]))>a{display:none}
+.member-email{margin:10px auto 28px;color:#645964;font-size:15px;overflow-wrap:anywhere}
+.member-actions{display:grid;gap:12px}
+.member-actions a{justify-content:space-between;padding:0 20px;min-height:56px;font:700 17px DM;
+ text-decoration:none;border:1px solid #ddd4d9;border-radius:16px;color:#32162f;transition:background .2s}
+.member-actions a:first-child{background:#32162f;color:white;border-color:#32162f}
+.member-actions span{font-size:23px}
+.member-actions a:hover{background:#fff3cc;color:#32162f}
+.member-actions a:first-child:hover{background:#53254e;color:white}
+.member-footer{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #ebe5e7;
+ margin-top:24px;padding-top:10px;font-size:14px}
+.member-footer a,.member-footer button{min-height:44px;color:#635662;font-weight:550;text-decoration:none}
+.member-footer :hover{text-decoration:underline}
+@media(max-width:370px){.member-actions a{font-size:15px;padding:0 14px}.member-footer{font-size:13px}}
