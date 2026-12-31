@@ -5,8 +5,8 @@ header{position:sticky;top:0;z-index:5;background:var(--paper);border:0}
 nav>*{color:#373737}nav .active{border-color:var(--gold)}
 .bar .outline{background:transparent;border-color:#222}
 .bar .outline:hover,.community button:hover{background:var(--gold);color:black}
-.story{height:calc(295svh - var(--bar));position:relative;background:var(--paper)}
-.stage{position:sticky;top:var(--bar);height:calc(100svh - var(--bar));min-height:480px;overflow:hidden}
+.story{height:auto;position:relative;background:var(--paper)}
+.stage{position:relative;top:0;height:calc(100svh - var(--bar));min-height:480px;overflow:hidden}
 .spread{height:100%;display:flex;align-items:center;position:relative}
 .copy{position:relative;z-index:1;width:53%}
 .kicker{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:700}
@@ -53,5 +53,6 @@ h1 em{font:550 1em/1.04 Fraunces,Georgia,serif;letter-spacing:-.06em;background:
  .story{height:auto}.stage{position:relative;top:0}.steps span{display:none}.art video.ready{visibility:hidden}
 }
 @media print{.story,.community{display:none}}
+
 
 
