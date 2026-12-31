@@ -7,6 +7,8 @@ SPIRIT 2027 · ANITS CSD · Education & Learning
 
 Students often have to reconcile academic cutoffs, income bands and document requirements across several portals. MeritMap checks a student profile against published criteria, explains each result and builds a shared document checklist and deadline calendar.
 
+[View the UML component diagram](docs/diagrams/README.md)
+
 ## A 90-second jury walkthrough
 
 1. **Start as a guest.** Let the envelope open or skip the film. Choose **Already a user?** and **Continue as guest**. Use the sample profile.
@@ -85,3 +87,4 @@ The UI uses HTML, CSS, JavaScript modules and Lucide. esbuild produces the brows
 Team Blitz curated the project experience for PS045 using Codex-assisted implementation and testing, Gemini illustrations and Higgsfield animation. Scholarship names and provider marks belong to their respective owners. See [asset licenses](assets/licenses/) and the [privacy notice](https://akhil-nuthalapati.github.io/meritmap-ps045/privacy.html).
 
 Student avatars use [Adventurer by Lisa Wischofsky](https://www.dicebear.com/styles/adventurer/) via DiceBear under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The generated SVG variants use custom hair and background options with a CSS-compatible browser animation.
+

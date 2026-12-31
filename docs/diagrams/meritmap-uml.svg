@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="990" viewBox="0 0 1440 990" role="img"><title>MeritMap UML component diagram</title><desc>Browser components depend on static assets, a local rule engine, Supabase authentication and PostgreSQL with row-level security.</desc><defs><marker id="a" markerWidth="12" markerHeight="12" refX="10" refY="5" orient="auto"><path d="M1 1L10 5L1 9" fill="none" stroke="#473444" stroke-width="1.4"/></marker></defs><rect width="1440" height="990" fill="#fbf8f1"/>
+<text x="58" y="55" fill="#331c31" font-family="Arial,sans-serif" font-size="38" font-weight="700" text-anchor="start">MeritMap</text>
+<text x="1380" y="52" fill="#331c31" font-family="Arial,sans-serif" font-size="17" font-weight="700" text-anchor="end">UML COMPONENT DIAGRAM     /     TEAM BLITZ     •     PS045</text>
+<rect x="36" y="90" width="1368" height="470" rx="18" fill="#f4ebdd"/>
+<text x="60" y="122" fill="#331c31" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">STUDENT BROWSER</text>
+<rect x="36" y="585" width="1368" height="190" rx="18" fill="#e0eee7"/>
+<text x="60" y="617" fill="#331c31" font-family="Arial,sans-serif" font-size="16" font-weight="700" text-anchor="start">SUPABASE</text>
+<rect x="80" y="150" width="340" height="100" rx="5" fill="#ffda60" stroke="#51384c" stroke-width="1.7"/>
+<text x="250" y="173" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle">«component»</text>
+<text x="250" y="204" fill="#331c31" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">Scholarship finder</text>
+<text x="250" y="230" fill="#331c31" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle">app.js · profile.js · story.js</text>
+<rect x="550" y="150" width="340" height="100" rx="5" fill="#fff" stroke="#51384c" stroke-width="1.7"/>
+<text x="720" y="173" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle">«component»</text>
+<text x="720" y="204" fill="#331c31" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">Eligibility and planning</text>
+<text x="720" y="230" fill="#331c31" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle">matcher.js · evaluate() · checklist()</text>
+<rect x="1020" y="150" width="340" height="100" rx="5" fill="#fff" stroke="#51384c" stroke-width="1.7"/>
+<text x="1190" y="173" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle">«artifact»</text>
+<text x="1190" y="204" fill="#331c31" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">39 scholarship tracks</text>
+<text x="1190" y="230" fill="#331c31" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle">data/awards.json · bundled at build</text>
+<rect x="80" y="414" width="340" height="100" rx="5" fill="#fff" stroke="#51384c" stroke-width="1.7"/>
+<text x="250" y="437" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle">«component»</text>
+<text x="250" y="468" fill="#331c31" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">Student profile</text>
+<text x="250" y="494" fill="#331c31" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle">student.js · avatar and saved fields</text>
+<rect x="550" y="414" width="340" height="100" rx="5" fill="#fff" stroke="#51384c" stroke-width="1.7"/>
+<text x="720" y="437" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle">«component»</text>
+<text x="720" y="468" fill="#331c31" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">Welcome and identity</text>
+<text x="720" y="494" fill="#331c31" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle">intro.js · welcome.js · identity.js</text>
+<rect x="1020" y="414" width="340" height="100" rx="5" fill="#fff" stroke="#51384c" stroke-width="1.7"/>
+<text x="1190" y="437" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle">«component»</text>
+<text x="1190" y="468" fill="#331c31" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">Scholarship directory</text>
+<text x="1190" y="494" fill="#331c31" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle">catalogue.js · search and filters</text>
+<rect x="80" y="638" width="340" height="100" rx="5" fill="#fff" stroke="#51384c" stroke-width="1.7"/>
+<text x="250" y="661" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle">«PostgreSQL table»</text>
+<text x="250" y="692" fill="#331c31" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">Private student profiles</text>
+<text x="250" y="718" fill="#331c31" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle">meritmap_profiles · owner-only rows</text>
+<rect x="550" y="638" width="340" height="100" rx="5" fill="#fff" stroke="#51384c" stroke-width="1.7"/>
+<text x="720" y="661" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle">«service»</text>
+<text x="720" y="692" fill="#331c31" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">Supabase Auth</text>
+<text x="720" y="718" fill="#331c31" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle">PKCE · email sign-in · recovery</text>
+<rect x="1020" y="638" width="340" height="100" rx="5" fill="#fff" stroke="#51384c" stroke-width="1.7"/>
+<text x="1190" y="661" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle">«PostgreSQL table»</text>
+<text x="1190" y="692" fill="#331c31" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">Public scholarship catalogue</text>
+<text x="1190" y="718" fill="#331c31" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle">meritmap_scholarships · read access</text>
+<rect x="80" y="822" width="340" height="100" rx="5" fill="#fff" stroke="#51384c" stroke-width="1.7"/>
+<text x="250" y="845" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle">«external service»</text>
+<text x="250" y="876" fill="#331c31" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">Google and GitHub</text>
+<text x="250" y="902" fill="#331c31" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle">Provider consent and identity</text>
+<rect x="550" y="822" width="340" height="100" rx="5" fill="#fff" stroke="#51384c" stroke-width="1.7"/>
+<text x="720" y="845" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle">«external service»</text>
+<text x="720" y="876" fill="#331c31" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">Gmail SMTP</text>
+<text x="720" y="902" fill="#331c31" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle">Verification and recovery messages</text>
+<rect x="1020" y="822" width="340" height="100" rx="5" fill="#ffda60" stroke="#51384c" stroke-width="1.7"/>
+<text x="1190" y="845" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="400" text-anchor="middle">«deployment node»</text>
+<text x="1190" y="876" fill="#331c31" font-family="Arial,sans-serif" font-size="21" font-weight="700" text-anchor="middle">GitHub Pages</text>
+<text x="1190" y="902" fill="#331c31" font-family="Arial,sans-serif" font-size="16" font-weight="400" text-anchor="middle">Serves HTML, JS, CSS and media</text>
+<path d="M420 200H550" fill="none" stroke="#473444" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<text x="485" y="187" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">evaluates</text>
+<path d="M890 200H1020" fill="none" stroke="#473444" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<text x="955" y="187" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">reads</text>
+<path d="M250 414V326H640V250" fill="none" stroke="#473444" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<text x="464" y="314" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">validates profile fields</text>
+<path d="M420 464H550" fill="none" stroke="#473444" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<text x="485" y="451" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">session</text>
+<path d="M720 514V638" fill="none" stroke="#473444" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<text x="765" y="577" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">sign-in</text>
+<path d="M250 514V638" fill="none" stroke="#473444" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<text x="344" y="577" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">save / load / delete</text>
+<path d="M1190 514V638" fill="none" stroke="#473444" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<text x="1260" y="577" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">REST read</text>
+<path d="M420 700H550" fill="none" stroke="#473444" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<text x="485" y="687" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">auth.uid()</text>
+<path d="M640 738V790H250V822" fill="none" stroke="#473444" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<text x="446" y="781" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">OAuth 2.0</text>
+<path d="M720 738V822" fill="none" stroke="#473444" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<text x="763" y="793" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">sends</text>
+<path d="M80 200H55V688H80" fill="none" stroke="#473444" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<text x="126" y="377" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">profile sync</text>
+<path d="M335 150V133H1378V872H1360" fill="none" stroke="#473444" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#a)"/>
+<text x="920" y="124" fill="#331c31" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">loads site assets</text>
+<text x="60" y="964" fill="#331c31" font-family="Arial,sans-serif" font-size="17" font-weight="400" text-anchor="start">Dashed arrows point to dependencies. The finder uses a local snapshot. The directory reads Supabase directly.</text></svg>
