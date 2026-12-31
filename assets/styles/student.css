@@ -1,0 +1,21 @@
+body{background:#faf7f1;color:#31172e}
+header .wrap,.save{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 0}
+main.wrap{max-width:1030px}
+h1{font-size:clamp(36px,5vw,54px);margin:36px 0 24px}
+#student{display:grid;grid-template-columns:30% 1fr;align-items:start;gap:24px}
+.portrait,.details{padding:clamp(20px,3vw,34px);border-radius:24px;border:1px solid #e8ded6;background:white;min-width:0}
+.portrait{text-align:center;background:#fff0c7;display:grid;justify-items:center;gap:18px}
+.portrait h2{font-size:26px;overflow-wrap:anywhere;max-width:100%}
+.portrait p{font-size:15px;color:#6a5141}
+#face{border-radius:50%;box-shadow:0 0 0 5px white}
+fieldset{border:none;padding:0;margin:0;min-width:0}
+fieldset+fieldset{margin-top:28px}
+legend{font:550 25px Fraunces,Georgia;margin-bottom:16px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fields label{display:grid;gap:6px;font-size:14px;margin:0}
+.fields input,.fields select{margin:0;width:100%;height:46px;border:1px solid #d9cfda;border-radius:12px;padding:0 11px;font-size:16px;min-width:0}
+.save{margin-top:24px;border-top:1px solid #eee;padding-bottom:0;justify-content:start;flex-wrap:wrap;font-size:14px}
+.save button{background:#32162f;border-radius:26px;padding:12px 26px}
+@media(max-width:760px){#student{grid-template-columns:1fr}#face{width:100px;height:100px}.portrait{gap:12px}}
+@media(max-width:520px){.fields{grid-template-columns:1fr}.save button{width:100%}}
+

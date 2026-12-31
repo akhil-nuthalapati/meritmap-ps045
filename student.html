@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Student profile · MeritMap</title>
+<link rel="stylesheet" href="assets/styles/style.css"><link rel="stylesheet" href="assets/styles/account.css"><link rel="stylesheet" href="assets/styles/student.css"></head>
+<body>
+<header><div class="wrap"><a class="logo" href="finder.html#discover"><img src="assets/icons/mark.svg" alt="">MeritMap</a><button id="logout" class="outline" hidden>Log out</button></div></header>
+<main class="wrap">
+<h1>Student profile</h1>
+<form id="student">
+<div class="portrait">
+<img id="face" width="156" height="156" src="assets/avatars/6.svg" alt="Student avatar">
+<h2 id="nickname">Your avatar</h2>
+<button type="button" id="shuffle" class="outline">Shuffle avatar ↻</button>
+<p>Use sample details for the demo. You can skip any field.</p>
+<a href="finder.html#discover">Browse scholarships →</a>
+</div>
+<div class="details">
+<fieldset disabled><legend>About you</legend>
+<div class="fields" id="personal">
+<label>Name<input name="display_name" maxlength="80" placeholder="e.g. Ananya Rao" autocomplete="off"></label>
+<label>College name<input name="college" maxlength="140" placeholder="e.g. Coastal College" autocomplete="off"></label>
+<label>Department<input name="department" maxlength="100" placeholder="e.g. Computer Science"></label>
+</div></fieldset>
+<fieldset disabled><legend>Scholarship criteria</legend><div class="fields" id="criteria"></div></fieldset>
+<div class="save"><button type="submit" disabled class="primary">Save profile</button><span role="status">Loading your profile…</span></div>
+</div></form>
+<footer><a href="privacy.html">Privacy and cookies</a><a href="https://www.dicebear.com/styles/adventurer/">Adventurer by Lisa Wischofsky · DiceBear</a><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></footer>
+</main><script type="module" src="assets/scripts/student.js"></script></body></html>

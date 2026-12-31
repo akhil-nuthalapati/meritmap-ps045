@@ -21,6 +21,7 @@ if(client){
  auth.onAuthStateChange((event,session)=>{
   if(event==='PASSWORD_RECOVERY'){recovery=true;sessionStorage.setItem('meritmap-recovery','yes')}
   if(event==='SIGNED_OUT'){recovery=false;sessionStorage.removeItem('meritmap-recovery')}
+  if(session && event==='SIGNED_IN' && !recovery){location.replace('student.html');return}
   display(session)
   if(session && event!=='TOKEN_REFRESHED'){history.replaceState(null,'',recovery?'#reset-password':'#account');get('access').scrollIntoView()}
   if(event==='SIGNED_OUT')history.replaceState(null,'','#access')
@@ -71,7 +72,9 @@ if(client){
    verify:()=>auth.verifyOtp({email,token:code.trim(),type:'email'}),
    verifyRecovery:()=>auth.verifyOtp({email,token:code.trim(),type:'recovery'})
   }
+  if(action==='verifyRecovery')recovery=true
   const ok=await request(button,callbacks[action],['recover','register'].includes(action)?'Check your inbox for the next step.':'')
+  if(!ok && action==='verifyRecovery')recovery=false
   form.elements.password.value=''
   if(ok && action==='verifyRecovery'){recovery=true;sessionStorage.setItem('meritmap-recovery','yes');display((await auth.getSession()).data.session)}
  }
@@ -79,11 +82,12 @@ if(client){
   event.preventDefault()
   const form=event.target
   if(await request(event.submitter,()=>auth.updateUser({password:form.elements.newPassword.value}),'Password updated.')){
-   form.reset();recovery=false;sessionStorage.removeItem('meritmap-recovery');display((await auth.getSession()).data.session);history.replaceState(null,'','#account')
+   form.reset();recovery=false;sessionStorage.removeItem('meritmap-recovery');display((await auth.getSession()).data.session);location.replace('student.html')
   }
  }
  get('logout').onclick=()=>request(get('logout'),()=>auth.signOut({scope:'local'}),'Signed out.')
 }
+
 
 
 

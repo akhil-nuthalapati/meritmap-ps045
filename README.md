@@ -65,11 +65,11 @@ The Node tests cover the dataset, score boundaries, concessions, dates and plann
 | [supabase/migrations](supabase/migrations/) | PostgreSQL schema, constraints, grants and row-level policies |
 | [tests](tests/) | Node and Playwright tests |
 | [assets](assets/) | Styles, fonts, videos, posters, icons, licenses and generated scripts |
-| Root HTML | Welcome, finder, directory and privacy entry points for GitHub Pages |
+| Root HTML | Welcome, student profile, finder, directory and privacy entry points for GitHub Pages |
 
 ## Database and authentication
 
-To use your own Supabase project, apply the three migration files in filename order in the SQL editor. Run `node supabase/seed.mjs` and execute the resulting `supabase/seed.sql` in that project. The seed upserts the 39 public records by ID.
+To use your own Supabase project, apply the migration files in filename order in the SQL editor. Run `node supabase/seed.mjs` and execute the resulting `supabase/seed.sql` in that project. The seed upserts the 39 public records by ID.
 
 - Supabase manages authentication in `auth.users`. Each optional `meritmap_profiles` row belongs to one user. Row-level policies check ownership for reads and writes. Account deletion cascades to the profile.
 - Guests and signed-in users can read `meritmap_scholarships`. Catalogue writes require privileged administration. Bookmarks and checklist progress last for the current page session.
@@ -83,3 +83,5 @@ The UI uses HTML, CSS, JavaScript modules and Lucide. esbuild produces the brows
 ## Credits
 
 Team Blitz curated the project experience for PS045 using Codex-assisted implementation and testing, Gemini illustrations and Higgsfield animation. Scholarship names and provider marks belong to their respective owners. See [asset licenses](assets/licenses/) and the [privacy notice](https://akhil-nuthalapati.github.io/meritmap-ps045/privacy.html).
+
+Student avatars use [Adventurer by Lisa Wischofsky](https://www.dicebear.com/styles/adventurer/) via DiceBear under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The generated SVG variants use custom hair and background options with a CSS-compatible browser animation.

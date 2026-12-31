@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "esbuild src/app.js src/welcome.js src/catalogue.js --bundle --minify --format=esm --splitting --chunk-names=shared-[hash] --outdir=assets/scripts",
+    "build": "esbuild src/app.js src/welcome.js src/catalogue.js src/student.js --bundle --minify --format=esm --splitting --chunk-names=shared-[hash] --outdir=assets/scripts",
     "test": "node --test tests/matcher.test.mjs",
     "check": "npm run build && npm test",
     "test:browser": "node tests/intro-check.mjs && node tests/check39.mjs && node tests/scroll.mjs && node tests/touch.mjs"

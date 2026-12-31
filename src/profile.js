@@ -5,6 +5,7 @@ export async function bindProfile(form,fill,run){
  if(!user)return
  document.querySelector('#student-link').textContent='My profile'
  document.querySelector('#profile-state').textContent='Signed in · Save your details below'
+ document.querySelector('#student-link').href='student.html'
  const controls=document.querySelector('#storage-tools')
  controls.hidden=false
  document.querySelector('.privacy').textContent='Save only fictional details to your private profile.'
@@ -27,3 +28,4 @@ export async function bindProfile(form,fill,run){
   }finally{for(const b of controls.querySelectorAll('button'))b.disabled=false}
  }
 }
+

@@ -7,7 +7,7 @@ const icons={Activity,UserRound,Sparkles,LockKeyhole,ScanSearch,X,Waves,Sun,Leaf
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)]
 function icon(k){return '<svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round">'+icons[k].map(([tag,a])=>'<'+tag+' '+Object.entries(a).map(([k,v])=>k+'="'+v+'"').join(' ')+'/>').join('')+'</svg>'}
 all('[data-i]').forEach(el=>el.outerHTML=icon(el.dataset.i))
-const options={gender:['Female','Male','Other'],disability:['Yes','No'],program:['B.E','B.Arch','MBBS','BAMS','BHMS','BDS','UG','PG','Diploma','ITI','PhD','Class 1-8','Class 9-10','Class 11-12','B.Tech','B.Sc','B.Com','B.A.','BFA','M.Sc','MBA'],year:['1st year','2nd year','3rd year','4th year'],category:['General','SC','ST','OBC','EWS','BC','EBC','DNT','Kapu','Minority'],state:['Andhra Pradesh','Telangana','Karnataka','Kerala','Tamil Nadu','Maharashtra','West Bengal','Uttar Pradesh','Chhattisgarh','Other state'],income:Object.keys(bands)}
+import {options} from './options.js'
 const form=$('#profile'),content=$('#content'),dlg=$('dialog')
 form.innerHTML=Object.keys(labels).map(k=>'<label>'+labels[k]+(k==='score'?' (%)':'')+(k==='score'?'<input name="score" inputmode="decimal" maxlength="6" placeholder="Unknown">':'<select name="'+k+'"><option value="">Unknown</option>'+options[k].map(v=>'<option>'+v+'</option>').join('')+'</select>')+'</label>').join('')+'<span role="alert" id="error"></span>'
 function fill(p){for(const k in labels)form.elements[k].value=p[k]??''}
@@ -114,5 +114,6 @@ new IntersectionObserver((entries,observer)=>{
  if(entries.some(entry=>entry.isIntersecting)){playMoment(profileArt);observer.disconnect()}
 }).observe(profileArt)
 bindProfile(form,fill,run).catch(()=>notify('Account storage is unavailable.'))
+
 
 
