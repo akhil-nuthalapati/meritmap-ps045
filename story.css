@@ -1,4 +1,4 @@
-body{--paper:#f1f4f7;--gold:#ffce26;--green:#191919;--line:#dadde0;--muted:#51555b;--bar:78px;background:#fafafa;color:#191919}
+body{--paper:#edece7;--gold:#ffce26;--green:#191919;--line:#dadde0;--muted:#51555b;--bar:78px;background:#fafafa;color:#191919}
 header{position:sticky;top:0;z-index:5;background:var(--paper);border:0}
 .bar{height:var(--bar)}
 .logo{font:800 28px DM;letter-spacing:-1.5px}
@@ -53,4 +53,5 @@ h1 em{font:550 1em/1.04 Fraunces,Georgia,serif;letter-spacing:-.06em;background:
  .story{height:auto}.stage{position:relative;top:0}.steps span{display:none}.art video.ready{visibility:hidden}
 }
 @media print{.story,.community{display:none}}
+
 
