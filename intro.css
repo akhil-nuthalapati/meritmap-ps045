@@ -1,0 +1,41 @@
+body{background:#ede5d9;color:#30132e}
+.welcome-header{position:absolute;inset:0 0 auto;background:transparent;border:none;z-index:4}
+.welcome-header .bar{width:92%;max-width:1440px}
+#skip{background:#fff8;border:1px solid #49264066}
+.story{height:100svh;overflow:hidden;position:relative;touch-action:pan-x pinch-zoom;background:#ede5d9}
+.frame{position:absolute;width:max(100vw,min(126svh,145vw));aspect-ratio:16/9;left:50%;top:50%;transform:translate(-50%,-50%);transition:width .52s cubic-bezier(.22,.75,.3,1)}
+.frame img,.frame video{position:absolute;inset:0;width:100%;height:100%;mask-image:linear-gradient(transparent,#000 10% 90%,transparent)}
+.settled .frame{width:clamp(840px,100vw,1650px)}
+.choices{position:absolute;inset:39.1% 38.1% 37.6%;display:grid;grid-template-rows:1fr 1fr;animation:appear .4s both}
+.choices a{background:transparent;color:#240f20;font-weight:750;font-size:clamp(15px,1.4vw,23px);transition:background .2s}
+.choices a:hover,.choices a:focus-visible{background:#fff4}
+.quote,.opening{position:absolute;text-align:center;left:50%;transform:translateX(-50%);width:90vw;margin:0}
+.quote{bottom:calc(50% + clamp(90px,10vw,162px));font:bold italic clamp(22px,2.45vw,42px)/1.2 Georgia,serif;display:none}
+.settled .quote{display:block;animation:appear .55s both}
+.opening{top:14%;font:600 clamp(26px,3.3vw,52px)/1.12 Fraunces,Georgia;pointer-events:none}
+.story:has(.steps button:not(:first-child)[aria-pressed=true]) .opening{display:none}
+.steps{position:absolute;bottom:3%;margin:0;width:100%;display:flex;justify-content:center}
+.steps span{display:block;font-size:13px}
+.account-section{padding:90px 16px 36px;min-height:100svh;background:radial-gradient(ellipse at top left,#f8edcc,transparent 56%),#ede5d9}
+.account-card{animation:enter .45s ease-out both;box-shadow:0 24px 70px #51213f12}
+.account-card h2{font-size:36px}
+.provider-list{margin-bottom:16px}
+.provider-list button:hover{background:#fff3ce}
+#guest,#switch{margin:16px 0}
+#guest a{width:100%;background:#ffce26;text-decoration:none}
+#identity form button{min-height:36px}
+#identity form .primary{min-height:46px}
+#account-status:empty{display:none}
+@keyframes appear{from{opacity:0}to{opacity:1}}
+@keyframes enter{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(max-width:650px){.opening{top:19%}.steps{bottom:8%}.steps button{width:36px}.steps span{margin-left:6px;font-size:11px}.quote{bottom:calc(50% + 100px)}}
+@media(max-height:500px){.opening,.settled .quote{font-size:19px}.opening{top:15%}.steps{bottom:0}.settled .frame{width:780px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.quote{bottom:calc(50% + clamp(108px,11.5vw,188px));text-wrap:balance}
+.account-card{padding:26px 34px}
+.account-card h2{margin:0}
+.account-card p{margin:6px 0 14px}
+.account-card details{margin:4px 0}
+#guest,#switch{margin:8px 0}
+@media(max-width:600px){.account-section{padding-top:72px}.account-card{padding:20px}.account-card h2{font-size:30px}.account-card p,.account-card summary{font-size:14px}.provider-list,.account-card form{gap:8px}.frame{width:125vw}.settled .frame{width:840px}}
+@media(max-height:500px){.settled .quote{bottom:calc(50% + 82px)}}
