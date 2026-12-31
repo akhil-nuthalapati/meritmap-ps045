@@ -1,14 +1,30 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MeritMap · Scholarship finder</title><link rel="stylesheet" href="style.css"><link rel="icon" href="mark.svg"></head>
-<body><a class="skip" href="#content">Skip to results</a>
-<header><div class="wrap bar"><a class="logo" href="#discover"><img src="mark.svg" alt="">MeritMap</a><nav><a href="#discover">Discover</a><a href="#plan">My plan <span id="badge"></span></a><button data-act="about">How it works</button></nav><button class="outline" data-act="log"><i data-i="Activity"></i> Agent activity</button></div></header>
-<main class="wrap"><section class="hero"><div class="eyebrow"><span></span> Scholarship discovery agent</div><h1>Find your <em>scholarship.</em></h1><p>Explore your matches, understand the rules and plan your next steps.</p><img src="books.svg" alt=""></section>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MeritMap · Scholarship finder</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="story.css?v=3"><link rel="icon" href="mark.svg?v=3"></head>
+<body id="home"><a class="skip" href="#content">Skip to results</a>
+<header><div class="wrap bar"><a class="logo" href="#home"><img src="mark.svg?v=3" alt="">MeritMap</a><nav><a href="#discover">Discover</a><a href="#plan">My plan <span id="badge"></span></a><button data-act="about">How it works</button></nav><button class="outline" data-act="log"><i data-i="Activity"></i> Agent activity</button></div></header>
+<main>
+<section class="story" aria-label="Scholarship journey">
+<div class="stage"><div class="wrap spread">
+<div class="copy">
+<div class="kicker"><span aria-hidden="true">✦</span> Scholarship finder</div>
+<h1>Find scholarships<br><em>that fit you.</em></h1>
+<p id="caption">Start with your grades, course and family income. See which scholarships you could qualify for.</p>
+<a class="go" href="#discover">Explore scholarships <span aria-hidden="true">↗</span></a>
+<div class="steps" role="group" aria-label="Jump to a step">
+<button aria-label="Find scholarships" aria-pressed="true"></button><button aria-label="Compare matches"></button><button aria-label="Plan applications"></button><button aria-label="Review documents"></button>
+<span>Scroll to explore ↓</span></div>
+</div>
+<div class="art" aria-hidden="true"><img src="step0.webp" alt="" fetchpriority="high"><video muted playsinline preload="auto" data-src="journey.mp4"></video></div>
+</div></div></section>
+<div class="wrap" id="discover"><div id="plan"></div>
 <div class="layout"><aside><div class="row"><h2><i data-i="UserRound"></i> Your profile</h2><div class="reset"><button data-act="blank">Clear</button> · <button data-act="reset">Reset</button></div></div>
 <div class="demo"><i data-i="Sparkles"></i> Fictional demo · use sample details</div>
 <form id="profile"></form>
 <button class="primary" data-act="check"><i data-i="ScanSearch"></i> Check eligibility</button>
 <div class="privacy"><i data-i="LockKeyhole"></i> Stays in this tab only</div>
 </aside><section id="content" tabindex="-1"></section></div>
-<footer>Team Blitz · PS045 · Fictional awards for demonstration <button data-act="about">Sources & privacy</button><button data-act="help">Help</button></footer></main>
+<section class="community"><img src="step4.webp" alt="Students sharing maps, certificates and study resources"><div><h2>Unsure where to start?</h2><p>Try the sample profile. Change one detail and see how it affects your matches.</p><button data-act="about">How matching works →</button></div></section><footer>Team Blitz · PS045 · Fictional awards for demonstration <button data-act="about">Sources & privacy</button><button data-act="help">Help</button></footer></div></main>
 <dialog aria-labelledby="dialogTitle"><form method="dialog"><button aria-label="Close" class="close"><i data-i="X"></i></button></form><div id="panel"></div></dialog>
-<div id="toast" role="status"></div><script type="module" src="app.js"></script></body></html>
+<div id="toast" role="status"></div><script type="module" src="app.js?v=3"></script></body></html>
+
+
