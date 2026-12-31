@@ -1,0 +1,9 @@
+node_modules/
+.env*
+*.pem
+*.key
+*.dpapi
+reports/
+test-results/
+supabase/.temp/
+supabase/seed.sql

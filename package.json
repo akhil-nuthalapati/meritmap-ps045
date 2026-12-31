@@ -1,0 +1,19 @@
+{
+  "name": "meritmap",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/app.js src/welcome.js src/catalogue.js --bundle --minify --format=esm --splitting --chunk-names=shared-[hash] --outdir=assets/scripts",
+    "test": "node --test tests/matcher.test.mjs",
+    "check": "npm run build && npm test",
+    "test:browser": "node tests/intro-check.mjs && node tests/check39.mjs && node tests/scroll.mjs && node tests/touch.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.121.0",
+    "lucide": "1.97.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.66.1"
+  }
+}
