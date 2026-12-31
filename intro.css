@@ -39,3 +39,12 @@ body{background:#ede5d9;color:#30132e}
 #guest,#switch{margin:8px 0}
 @media(max-width:600px){.account-section{padding-top:72px}.account-card{padding:20px}.account-card h2{font-size:30px}.account-card p,.account-card summary{font-size:14px}.provider-list,.account-card form{gap:8px}.frame{width:125vw}.settled .frame{width:840px}}
 @media(max-height:500px){.settled .quote{bottom:calc(50% + 82px)}}
+.quote{font-family:Georgia,serif;font-weight:700;font-style:italic;line-height:1.08;letter-spacing:-.035em;font-size:clamp(29px,3.2vw,50px)}
+.choices{inset:38.6% 37.5% 37%;border-radius:clamp(15px,1.5vw,26px);overflow:hidden;box-shadow:0 0 0 5px #46103f,0 8px 24px #300e3226}
+.choices a{font:750 clamp(18px,1.65vw,26px)/1.1 DM,Arial,sans-serif;letter-spacing:-.025em;background:#fff1;transition:background .2s}
+.choices a:focus-visible{outline:3px solid #351331;outline-offset:-5px}
+.choices a:hover{background:#fff5}
+.settled .frame{width:clamp(940px,103vw,1650px)}
+@media(max-width:600px){.quote{bottom:calc(50% + 113px)}}
+@media(max-height:590px){.settled .frame{width:790px}.settled .quote{font-size:22px;bottom:calc(50% + 86px)}.welcome-header .bar{height:48px}}
+@media(max-height:370px){.settled .quote{font-size:17px}.steps{bottom:-5px}}
