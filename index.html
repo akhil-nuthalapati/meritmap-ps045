@@ -1,33 +1,19 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MeritMap · Scholarship finder</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="story.css?v=chap3"><link rel="icon" href="mark.svg?v=hf1"></head>
-<body id="home"><a class="skip" href="#content">Skip to results</a>
-<header><div class="wrap bar"><a class="logo" href="#home"><img src="mark.svg?v=hf1" alt="">MeritMap</a><nav><a href="#discover">Discover</a><a href="#plan">My plan <span id="badge"></span></a><button data-act="about">How it works</button></nav><button class="outline" data-act="log"><i data-i="Activity"></i> Agent activity</button></div></header>
-<main>
-<section class="story" aria-label="Scholarship journey">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MeritMap · Scholarship finder</title><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="story.css?v=chap3"><link rel="icon" href="mark.svg?v=hf1"><link rel="stylesheet" href="account.css"></head>
+<body id="home"><header class="welcome-header"><div class="wrap bar"><a href="./" class="logo"><img src="mark.svg" alt="">MeritMap</a><a class="outline" href="finder.html#discover">Explore as guest ↗</a></div></header><main><section class="story" aria-label="Scholarship journey">
 <div class="stage"><div class="wrap spread">
 <div class="copy">
-<div class="kicker"><span aria-hidden="true">✦</span> Scholarship finder</div>
-<h1>Find scholarships<br><em>that fit you.</em></h1>
-<p id="caption">Start with your grades, course and family income. See which scholarships you could qualify for.</p>
-<a class="go" href="#discover">Explore scholarships <span aria-hidden="true">↗</span></a>
+<div class="kicker"><span aria-hidden="true">✦</span> Welcome to MeritMap</div>
+<h1>Your scholarship<br><em>journey starts here.</em></h1>
+<p id="caption">Explore scholarships with a fictional profile. You can start looking straight away.</p>
+<a class="go" href="#access">Choose how to enter <span aria-hidden="true">↗</span></a>
 <div class="steps" role="group" aria-label="Jump to a step">
 <button aria-label="Find scholarships" aria-pressed="true"></button><button aria-label="Compare matches"></button><button aria-label="Plan applications"></button><button aria-label="Review documents"></button>
 <span>Scroll to explore ↓</span></div>
 </div>
 <div class="art" aria-hidden="true"><img src="step0.webp?v=hf1" alt="" fetchpriority="high"><video muted playsinline preload="auto" data-src="journey.mp4?v=hf1"></video></div>
 </div></div></section>
-<div class="wrap" id="discover"><div id="plan"></div>
-<div class="layout"><aside><div class="row"><h2><i data-i="UserRound"></i> Your profile</h2><div class="reset"><button data-act="blank">Clear</button> · <button data-act="reset">Reset</button></div></div>
-<div class="demo"><i data-i="Sparkles"></i> Fictional demo · use sample details</div>
-<form id="profile"></form>
-<button class="primary" data-act="check"><i data-i="ScanSearch"></i> Check eligibility</button>
-<div class="privacy"><i data-i="LockKeyhole"></i> Stays in this tab only</div>
-</aside><section id="content" tabindex="-1"></section></div>
-<section class="community"><img src="step4.webp" alt="Students sharing maps, certificates and study resources"><div><h2>Unsure where to start?</h2><p>Try the sample profile. Change one detail and see how it affects your matches.</p><button data-act="about">How matching works →</button></div></section><footer>Team Blitz · PS045 · Fictional awards for demonstration <button data-act="about">Sources & privacy</button><button data-act="help">Help</button></footer></div></main>
-<dialog aria-labelledby="dialogTitle"><form method="dialog"><button aria-label="Close" class="close"><i data-i="X"></i></button></form><div id="panel"></div></dialog>
-<div id="toast" role="status"></div><script type="module" src="app.js?v=chap3"></script></body></html>
-
-
-
-
-
+<section id="access" class="account-section"><div class="account-card"><h2>Make a start.</h2><p>Explore the fictional awards now, or start by choosing a student profile.</p><div id="guest"><a class="go" href="finder.html#discover">Browse as guest →</a> <a class="outline" href="finder.html#profile">Try a sample profile</a></div>
+<section id="identity" hidden><h3>Test account sign-in</h3><div class="provider-list"><button data-provider="google" class="outline">Continue with Google</button><button data-provider="github" class="outline">Continue with GitHub</button></div><form id="credentials"><label>Email (username)<input name="email" type="email" autocomplete="username" required></label><label>Password<input name="password" type="password" autocomplete="current-password"></label><button class="primary" value="login">Sign in</button><button class="outline" value="register">Create account</button><button value="recover">Forgot password?</button><details><summary>Enter an email verification or recovery code</summary><label>Email code<input name="code" autocomplete="one-time-code" inputmode="numeric"></label><button value="verify">Verify registration</button><button value="verifyRecovery">Verify recovery code</button></details></form></section>
+<form id="new-password" hidden><label>New password · 12 or more characters<input name="newPassword" type="password" minlength="12" required autocomplete="new-password"></label><button class="primary">Set new password</button></form>
+<div id="member" hidden><h3>Your account</h3><a class="go" href="finder.html#profile">Edit student profile</a> <a href="finder.html#discover">Skip to scholarships</a><button id="logout" class="outline">Sign out</button></div><p role="status" id="account-status"></p><a href="privacy.html">Privacy and cookies</a></div></section></main><script type="module" src="welcome.js?v=2"></script></body></html>
